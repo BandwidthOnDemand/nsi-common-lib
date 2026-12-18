@@ -31,17 +31,17 @@
     <!-- renovate: depName=org.apache.maven.plugins:maven-compiler-plugin -->
     <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
     <!-- renovate: depName=org.apache.maven.plugins:maven-surefire-plugin -->
-    <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
+    <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
     <!-- renovate: depName=org.apache.maven.plugins:maven-failsafe-plugin -->
-    <maven-failsafe-plugin.version>3.6.1</maven-failsafe-plugin.version>
+    <maven-failsafe-plugin.version>3.7.0</maven-failsafe-plugin.version>
     <!-- renovate: depName=org.apache.maven.plugins:maven-install-plugin -->
     <maven-install-plugin.version>3.2.0</maven-install-plugin.version>
     <!-- renovate: depName=org.apache.maven.plugins:maven-deploy-plugin -->
     <maven-deploy-plugin.version>3.2.0</maven-deploy-plugin.version>
     <!-- renovate: depName=org.codehaus.mojo:versions-maven-plugin -->
-    <versions-maven-plugin.version>2.25.3</versions-maven-plugin.version>
-    <jaxb2-maven-plugin.version>4.3.0</jaxb2-maven-plugin.version>
-    <istack.version>4.2.0</istack.version>
+    <versions-maven-plugin.version>2.26.0</versions-maven-plugin.version>
+    <jaxb2-maven-plugin.version>4.3.1</jaxb2-maven-plugin.version>
+    <istack.version>4.2.1</istack.version>
     <error-prone.version>2.53.0</error-prone.version>
     <jacoco.version>0.8.16</jacoco.version>
     <maven-dependency-plugin.version>3.11.0</maven-dependency-plugin.version>
