@@ -4,7 +4,7 @@
 #CERTFILE="certificates/host.cer"
 #CAFILE="certificates/host.ca"
 
-MAVEN_IMAGE ?= maven:3.10.2-eclipse-temurin-17@sha256:57ea536092d3bfaa7c1889c544e2428f39b7b115cddecfe4fe2b401bded0fd58
+MAVEN_IMAGE ?= maven:3.10.3-eclipse-temurin-17@sha256:82f665df438fc87e2e50e7d04c347f3574125fceb384b7864942ecfffd3113d1
 
 all:	build 
 
